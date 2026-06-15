@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Page</title>
+    <link rel="stylesheet" href="../css/styleorder.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="menu-toggle" id="menuOpen">
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-left">
+            <a href="../html/home.html">Home</a>
+            <a href="../html/product.html">Product</a>
+            <a href="../html/reward.html">Rewards</a>
+            <a href="../html/aboutus.html">About Us</a>
+        </div>
+
+        <div class="logo">EnVISION</div>
+
+        <div class="nav-right">
+            <a href="../html/order.html">Shop</a>
+        </div>
+    </header>
+
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <header class="mobile-menu-header">
+            <div class="menu-close" id="menuClose">&times;</div>
+            <div class="logo dark-logo">EnVISION</div>
+            <div class="nav-right-mobile">
+                <a href="../html/order.html">Shop</a>
+            </div>
+        </header>
+
+        <div class="mobile-menu-content">
+            <nav class="main-nav-mobile">
+                <a href="../html/home.html">Home</a>
+                <a href="../html/product.html">Product</a>
+                <a href="../html/reward.html">Rewards</a>
+                <a href="../html/aboutus.html">About Us</a>
+            </nav>
+        </div>
+    </div>
+
+    <section class="hero">
+        <img src="../asset/mybinigwshop.jpg" alt="Shop Banner">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1>Happy Shopping</h1>
+        </div>
+    </section>
+
+    <section class="order-section">
+
+        <div class="form-container">
+
+            <h1>Place Your Order</h1>
+
+            <form id="orderForm">
+
+                <div class="input-container">
+                    <label for="customerName">Customer Name</label>
+                    <input type="text" id="customerName">
+                </div>
+
+                <div class="input-container">
+                    <label for="email">Email</label>
+                    <input type="email" id="email">
+                </div>
+
+                <div class="input-container">
+                    <label for="service">Select Frame</label>
+
+                    <select id="service">
+                        <option value="">Choose a Frame</option>
+                        <option>Ruby 1.0</option>
+                        <option>Sooya 1.0</option>
+                        <option>jade 1.0</option>
+                        <option>Leo 1.0</option>
+                        <option>rosie 1.0</option>
+                        <option>wintour 1.0</option>
+                    </select>
+                </div>
+
+                <div class="input-container">
+
+                    <label>Payment Method</label>
+
+                    <div class="option">
+                        <input type="radio" name="payment" id="transfer" value="Transfer">
+                        <label for="transfer">Transfer</label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" name="payment" id="cash" value="Cash">
+                        <label for="cash">Cash</label>
+                    </div>
+
+                </div>
+
+                <div class="input-container">
+
+                    <label>Add-ons</label>
+
+                    <div class="option">
+                        <input type="checkbox" id="antiReflective">
+                        <label for="antiReflective">Anti Reflective Lens</label>
+                    </div>
+
+                    <div class="option">
+                        <input type="checkbox" id="blueLight">
+                        <label for="blueLight">Blue Light Protection</label>
+                    </div>
+
+                    <div class="option">
+                        <input type="checkbox" id="premiumCase">
+                        <label for="premiumCase">Premium Case</label>
+                    </div>
+
+                </div>
+
+                <div class="policy-container">
+                    <input type="checkbox" id="policy">
+                    <label for="policy">
+                        I agree to the Terms and Conditions
+                    </label>
+                </div>
+
+                <input type="submit" value="Place Order" id="submit">
+
+            </form>
+
+        </div>
+
+        <div id="dialog-box"></div>
+
+    </section>
+
+    <script src="../javascript/scriptshop.js"></script>
+
+</body>
+</html>
